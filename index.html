@@ -4,32 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="bootstrap/bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
     <title>MY_TOKO</title>
 </head>
 <body>
-    <nav class="navbar navbar-expand-sm bg-info navbar-dark">
-        
-            <!-- brand -->
-            <a class="navbar-brand" href="#">MY_TOKO</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <!-- link -->
-        <div class="collapse navbar-collapse" id="collapsibleNavbar">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <a class="nav-link active" href="#">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#">About</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link disabled" href="#">Products</a>
-                </li>
-            </ul>
+    <nav class="navbar navbar-expand-sm bg-info navbar-dark fixed-top">
+        <div class="container">
+                <!-- brand -->
+                <a class="navbar-brand" href="#">MY_TOKO</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- link -->
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disable" href="#">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disable" href="login.html"><i class="fa-solid fa-arrow-right-to-bracket"></i></a> 
+                    </li>
+                </ul>
+            </div>
         </div>
     </nav>
-    <div class="container pt-2">
+    <div class="container pt-5 mt-3">
             <div id="mya" class="carousel slide" data-bs-ride="carousel">
                 <!-- indikator -->
                  <div class="carousel-indicators">
@@ -69,143 +74,129 @@
                 <a class="nav-link " data-bs-toggle="tab" href="#category2">cardigan</a>
         </li>
              <li class="nav-item">
-                <a class="nav-link " data-bs-toggle="tab" href="#category3">rok</a>
+                <a class="nav-link " data-bs-toggle="tab" href="#category3">hijab</a>
         </li>
     </ul>
              <!-- tabel panel -->
-         <div class="tab-content m-4">
+        <div class="tab-content mt-4">
                 <!-- category1 -->
                 <div class="tab-pane container active" id="category1">
-                    <div class="row justify-content-center d-flex">
-                        <div class="col-12 col-sm-6 col-md-4 mb-4">
-                            <div class="card h-100 text-center">
-                                <img class="card-img-top" src="images/card1.jpg" alt="Card image" >
-                                 <div class="card-body">
-                                 <h4 class="card-title">Kemeja Hitam Elegan</h4>
-                                 <p class="card-text">Kemeja lengan panjang dengan detail ruffle di bagian kerah.</p>
-                                 <a href="#" class="btn btn-primary">Add </a>
-                                </div>
+                <div class="row">
+                    <div class="col">
+                        <div class="card" style="width: 400px">
+                            <img class="card-images-top" src="images/kemeja1.jpg" height="400px" width="400px" alt="Card image">
+                            <div class="card-body">
+                                <h4 class="card-title">Kemeja</h4>
+                                <p class="card-text">20.000</p>
+                                <a href="detail_product/detail_kemeja1.html" class="btn btn-primary">Lihat Produk</a>
                             </div>
                         </div>
                     </div>
-                    <div class="row justify-content-center d-flex">
-                        <div class="col-12 col-sm-6 col-md-4 mb-4">
-                            <div class="card h-100 text-center">
-                                <img class="card-img-top" src="images/card2.jpg" alt="Card image" >
-                                 <div class="card-body">
-                                 <h4 class="card-title">Kemeja Mustard Kasual</h4>
-                                 <p class="card-text">Kemeja pendek berwarna mustard dengan dua kantong depan.</p>
-                                 <a href="#" class="btn btn-primary">Add </a>
-                                </div>
+                     <div class="col">
+                        <div class="card" style="width: 400px">
+                            <img class="card-images-top" src="images/kemeja2.jpg" height="400px" width="400px" alt="Card image">
+                            <div class="card-body">
+                                <h4 class="card-title">Kemeja</h4>
+                                <p class="card-text">20.000</p>
+                                <a href="detail_product/kemeja2.html" class="btn btn-primary">Lihat Produk</a>
                             </div>
                         </div>
                     </div>
-                    <div class="row justify-content-center d-flex">
-                        <div class="col-12 col-sm-6 col-md-4 mb-4">
-                            <div class="card h-100 text-center">
-                                <img class="card-img-top" src="images/card3.jpg" alt="Card image" >
-                                 <div class="card-body">
-                                 <h4 class="card-title">Kemeja Putih Motif Kotak</h4>
-                                 <p class="card-text">Kemeja lengan panjang dengan motif grid hitam.</p>
-                                 <a href="#" class="btn btn-primary">Add </a>
-                                </div>
+                     <div class="col">
+                        <div class="card" style="width: 400px">
+                            <img class="card-images-top" src="images/kemeja3.jpg" height="400px" width="400px" alt="Card image">
+                            <div class="card-body">
+                                <h4 class="card-title">Kemeja</h4>
+                                <p class="card-text">20.000</p>
+                                <a href="detail_product/kemeja3.html" class="btn btn-primary">Lihat Produk</a>
                             </div>
                         </div>
                     </div>
+                </div>
                 </div>
                 <!-- category2 -->
                 <div class="tab-pane container" id="category2">
-                    <div class="row justify-content-center d-flex">
-                        <div class="col-12 col-sm-6 col-md-4 mb-4">
-                            <div class="card h-100 text-center">
-                                <img class="card-img-top" src="images/card1a.jpg" alt="Card image" >
-                                 <div class="card-body">
-                                 <h4 class="card-title">Cardigan Abu Casual</h4>
-                                 <p class="card-text">Cardigan lengan panjang berwarna abu-abu muda, cocok untuk gaya santai atau semi-formal.</p>
-                                 <a href="#" class="btn btn-primary">Add </a>
-                                </div>
+                <div class="row">
+                    <div class="col">
+                        <div class="card" style="width: 400px">
+                            <img class="card-images-top" src="images/cardi1.jpg" height="400px" width="400px" alt="Card image">
+                            <div class="card-body">
+                                <h4 class="card-title">Cardigan</h4>
+                                <p class="card-text">20.000</p>
+                                <a href="detail_product/cardi1.html" class="btn btn-primary">Lihat Produk</a>
                             </div>
                         </div>
                     </div>
-                    <div class="row justify-content-center d-flex">
-                        <div class="col-12 col-sm-6 col-md-4 mb-4">
-                            <div class="card h-100 text-center">
-                                <img class="card-img-top" src="images/card2a.jpg" alt="Card image" >
-                                 <div class="card-body">
-                                 <h4 class="card-title">Cardigan Rajut</h4>
-                                 <p class="card-text">Cardigan rajut warna cream dengan tekstur halus dan hangat.</p>
-                                 <a href="#" class="btn btn-primary">Add </a>
-                                </div>
+                     <div class="col">
+                        <div class="card" style="width: 400px">
+                            <img class="card-images-top" src="images/cardi2.jpg" height="400px" width="400px" alt="Card image">
+                            <div class="card-body">
+                                <h4 class="card-title">Cardigan</h4>
+                                <p class="card-text"><i class="fa-solid fa-barcode"></i></p>
+                                <a href="detail_product/cardi2.html" class="btn btn-primary">Lihat Produk</a>
                             </div>
                         </div>
                     </div>
-                    <div class="row justify-content-center d-flex">
-                        <div class="col-12 col-sm-6 col-md-4 mb-4">
-                            <div class="card h-100 text-center">
-                                <img class="card-img-top" src="images/card3a.jpg" alt="Card image" >
-                                 <div class="card-body">
-                                 <h4 class="card-title">Cardigan Pastel Stylish</h4>
-                                 <p class="card-text">Cardigan warna biru pastel dengan potongan longgar.Cardigan warna biru pastel dengan potongan longgar.</p>
-                                 <a href="#" class="btn btn-primary">Add </a>
-                                </div>
+                     <div class="col">
+                        <div class="card" style="width: 400px">
+                            <img class="card-images-top" src="images/cardi3.jpg" height="400px" width="400px" alt="Card image">
+                            <div class="card-body">
+                                <h4 class="card-title">Cardigan</h4>
+                                <p class="card-text">20.000</p>
+                                <a href="detail_product/cardi3.html" class="btn btn-primary">Lihat Produk</a>
                             </div>
                         </div>
                     </div>
+                </div>
                 </div>
                 <!-- category3 -->
                 <div class="tab-pane container" id="category3">
-                    <div class="row justify-content-center d-flex ">
-                        <div class="col-12 col-sm-6 col-md-4 mb-4">
-                            <div class="card h-100 text-center">
-                                <img class="card-img-top" src="images/card1b.jpg" alt="Card image" >
-                                 <div class="card-body">
-                                 <h4 class="card-title">Rok Layered</h4>
-                                 <p class="card-text"> Rok panjang berwarna abu gelap dengan tiga kancing depan dan lapisan inner putih di bawah.</p>
-                                 <a href="#" class="btn btn-primary">Add </a>
-                                </div>
+                <div class="row">
+                    <div class="col">
+                        <div class="card" style="width: 400px">
+                            <img class="card-images-top" src="images/hijab1.jpg" height="400px" width="400px" alt="Card image">
+                            <div class="card-body">
+                                <h4 class="card-title">Hijab</h4>
+                                <p class="card-text">20.000</p>
+                                <a href="detail_product/hjb1.html" class="btn btn-primary">Lihat Produk</a>
                             </div>
                         </div>
                     </div>
-                    <div class="row justify-content-center d-flex ">
-                        <div class="col-12 col-sm-6 col-md-4 mb-4">
-                            <div class="card h-100 text-center">
-                                <img class="card-img-top" src="images/card2b.jpg" alt="Card image" >
-                                 <div class="card-body">
-                                 <h4 class="card-title">Rok Lipit Peach</h4>
-                                 <p class="card-text">Rok A-line berwarna peach dengan detail lipit rapi. Memberi kesan cerah dan feminim, cocok untuk gaya remaja Korea.</p>
-                                 <a href="#" class="btn btn-primary">Add </a>
-                                </div>
+                     <div class="col">
+                        <div class="card" style="width: 400px">
+                            <img class="card-images-top" src="images/hijab2.jpg" height="400px" width="400px" alt="Card image">
+                            <div class="card-body">
+                                <h4 class="card-title">Hijab</h4>
+                                <p class="card-text">20.000</p>
+                                <a href="detail_product/hjb2.html" class="btn btn-primary">Lihat Produk</a>
                             </div>
                         </div>
                     </div>
-                    <div class="row justify-content-center d-flex ">
-                        <div class="col-12 col-sm-6 col-md-4 mb-4">
-                            <div class="card h-100 text-center">
-                                <img class="card-img-top" src="images/card3b.jpg" alt="Card image" >
-                                 <div class="card-body">
-                                 <h4 class="card-title">Rok A-line high waist</h4>
-                                 <p class="card-text">Rok A-line high waist berwarna cream dengan belahan samping kiri yang dihiasi 4 pita dekoratif.</p>
-                                 <a href="#" class="btn btn-primary">Add </a>
-                                </div>
+                     <div class="col">
+                        <div class="card" style="width: 400px">
+                            <img class="card-images-top" src="images/hjab3.jpg" height="400px" width="400px" alt="Card image">
+                            <div class="card-body">
+                                <h4 class="card-title">Hijjab</h4>
+                                <p class="card-text">20.000</p>
+                                <a href="detail_product/hjb3.html" class="btn btn-primary">Lihat Produk</a>
                             </div>
                         </div>
                     </div>
                 </div>
+            </div>
         </div>
-
-    <footer class="bg-light text-dark pt-5 pb-4">
-        <div class="container text-center text-md-start">
-            <div class="row">
-
-                <!-- Brand & Deskripsi -->
-                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mb-4">
-                    <h5 class="fw-bold text-uppercase">MY_TOKO</h5>
-                    <p class="text-muted">
-                    MY_TOKO adalah toko online fashion Korea yang menghadirkan gaya feminin, minimalis, dan stylish. Cocok untuk kamu yang ingin tampil manis dan elegan setiap hari.
-                    </p>
-                    <a href="#" class="btn btn-outline-dark btn-sm">Tentang Kami</a>
+<br>
+ <footer class="bg-light text-dark pt-5 pb-4">
+    <div class="container text-center text-md-start">
+        <div class="row">
+            <!-- Brand & Deskripsi -->
+            <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mb-4">
+                <h5 class="fw-bold text-uppercase">MY_TOKO</h5>
+                <p class="text-muted">
+                 MY_TOKO adalah toko online fashion Korea yang menghadirkan gaya feminin, minimalis, dan stylish. Cocok untuk kamu yang ingin tampil manis dan elegan setiap hari.
+                </p>
+                <a href="#" class="btn btn-outline-dark btn-sm">Tentang Kami</a>
                 </div>
-
             <!-- Navigasi -->
             <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
                 <h6 class="text-uppercase fw-bold">Halaman</h6>
@@ -216,7 +207,6 @@
                 <li><a href="#" class="text-decoration-none text-dark">Kebijakan Privasi</a></li>
                 </ul>
             </div>
-
             <!-- Kontak -->
             <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
                 <h6 class="text-uppercase fw-bold">Kontak</h6>
@@ -224,14 +214,26 @@
                 <p>Email: info@mytoko.id</p>
                 <a href="#" class="btn btn-success btn-sm">Konsul & COD</a>
             </div>
-
-        <!-- Copyright -->
-        <div class="text-center mt-4 text-muted">
-            © 2026 MY_TOKO. All rights reserved.
+            <!-- Sosial Media -->
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mb-4">
+                <h6 class="text-uppercase fw-bold">Ikuti Kami</h6>
+                <div class="d-flex gap-2">
+                <alt="TikTok" width="24">
+                <alt="Instagram" width="24">
+                <alt="Facebook" width="24">
+                <alt="YouTube" width="24">
+                </div>
+            </div>
         </div>
+    </div>
+            <!-- Copyright -->
+            <div class="text-center mt-4 text-muted">
+            © 2026 MY_TOKO. All rights reserved.
+            </div>
 </footer>
          
 
 </body>
 </html>
 <script src="bootstrap/bootstrap-5.0.2-dist/js/bootstrap.min.js"></script>
+<script src="fontawesome/js/all.min.js"></script>
